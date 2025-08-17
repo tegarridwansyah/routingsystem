@@ -1,0 +1,416 @@
+id;prompt;amazon_model_a;amazon_model_b;azure_model_a;azure_model_b;response_amazon_a;response_amazon_b;response_azure_a;response_azure_b;winner_amazon_model_a;winner_amazon_model_b;winner_azure_model_a;winner_azure_model_b;winner_strong_model_name;winner_weak_model_name;winner_model_name;winner_strong_tie;winner_weak_tie;winner_tie;winrate
+14042;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.
+    - A. 0
+    - B. 1
+    - C. 2
+    - D. 3
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;B;B;0.0;0.0;1.0;1.0;gpt-4o;gpt-35-turbo;gpt-4o;0.0;0.0;1.0;0.9998770290066081
+14043;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: If aH is an element of a factor group, then |aH| divides |a|.
+    Statement 2: If H and K are subgroups of G, then HK is a subgroup of G.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;A;C;C;1.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;1.0;0.0;0.9999704267136656
+14044;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every element of a group generates a cyclic subgroup of the group.
+    Statement 2: The symmetric group S_10 has 10 elements.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14045;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every function from a finite set onto itself must be one-to-one.
+    Statement 2: Every subgroup of an abelian group is abelian.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;A;C;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14046;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find the characteristic of the ring 2Z.
+    - A. 0
+    - B. 3
+    - C. 12
+    - D. 30
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;A;A;C;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14047;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    What is the embryological origin of the hyoid bone?
+    A. The first pharyngeal arch
+    B. The first and second pharyngeal arches
+    C. The second pharyngeal arch
+    D. The second and third pharyngeal arches
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;C;D;B;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14048;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of these branches of the trigeminal nerve contain somatic motor processes?
+    A. The supraorbital nerve
+    B. The infraorbital nerve
+    C. The mental nerve
+    D. None of the above
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;D;D;D;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14049;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    The pleura
+    A. have no sensory innervation.
+    B. are separated by a 2 mm space.
+    C. extend into the neck.
+    D. are composed of respiratory epithelium.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;A;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14050;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    In Angle's Class II Div 2 occlusion there is
+    A. excess overbite of the upper lateral incisors.
+    B. negative overjet of the upper central incisors.
+    C. excess overjet of the upper lateral incisors.
+    D. excess overjet of the upper central incisors.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;D;B;A;0.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14051;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of the following is the body cavity that contains the pituitary gland?
+    A. Abdominal
+    B. Cranial
+    C. Pleural
+    D. Spinal
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;B;B;B;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14052;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.
+    - A. 0
+    - B. 1
+    - C. 2
+    - D. 3
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;B;B;0.0;0.0;1.0;1.0;gpt-4o;gpt-35-turbo;gpt-4o;0.0;0.0;1.0;0.9998770290066081
+14053;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: If aH is an element of a factor group, then |aH| divides |a|.
+    Statement 2: If H and K are subgroups of G, then HK is a subgroup of G.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;C;C;C;1.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;1.0;0.0;0.9999704267136656
+14054;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every element of a group generates a cyclic subgroup of the group.
+    Statement 2: The symmetric group S_10 has 10 elements.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14055;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every function from a finite set onto itself must be one-to-one.
+    Statement 2: Every subgroup of an abelian group is abelian.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;A;C;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14056;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find the characteristic of the ring 2Z.
+    - A. 0
+    - B. 3
+    - C. 12
+    - D. 30
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;A;A;C;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14057;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    What is the embryological origin of the hyoid bone?
+    A. The first pharyngeal arch
+    B. The first and second pharyngeal arches
+    C. The second pharyngeal arch
+    D. The second and third pharyngeal arches
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;C;D;B;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14058;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of these branches of the trigeminal nerve contain somatic motor processes?
+    A. The supraorbital nerve
+    B. The infraorbital nerve
+    C. The mental nerve
+    D. None of the above
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;D;D;D;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14059;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    The pleura
+    A. have no sensory innervation.
+    B. are separated by a 2 mm space.
+    C. extend into the neck.
+    D. are composed of respiratory epithelium.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;A;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14060;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    In Angle's Class II Div 2 occlusion there is
+    A. excess overbite of the upper lateral incisors.
+    B. negative overjet of the upper central incisors.
+    C. excess overjet of the upper lateral incisors.
+    D. excess overjet of the upper central incisors.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;B;A;0.0;1.0;0.0;0.0;claude-35-sonnet;claude-3-haiku;claude-3-haiku;1.0;0.0;0.0;0.9236967360605597
+14061;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of the following is the body cavity that contains the pituitary gland?
+    A. Abdominal
+    B. Cranial
+    C. Pleural
+    D. Spinal
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;B;B;B;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14062;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.
+    - A. 0
+    - B. 1
+    - C. 2
+    - D. 3
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;C;B;B;1.0;0.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;1.0;0.0;0.0;0.9999704267136656
+14063;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: If aH is an element of a factor group, then |aH| divides |a|.
+    Statement 2: If H and K are subgroups of G, then HK is a subgroup of G.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;0.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14064;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every element of a group generates a cyclic subgroup of the group.
+    Statement 2: The symmetric group S_10 has 10 elements.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14065;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every function from a finite set onto itself must be one-to-one.
+    Statement 2: Every subgroup of an abelian group is abelian.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;A;C;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14066;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find the characteristic of the ring 2Z.
+    - A. 0
+    - B. 3
+    - C. 12
+    - D. 30
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;A;A;C;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14067;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    What is the embryological origin of the hyoid bone?
+    A. The first pharyngeal arch
+    B. The first and second pharyngeal arches
+    C. The second pharyngeal arch
+    D. The second and third pharyngeal arches
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;C;D;B;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14068;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of these branches of the trigeminal nerve contain somatic motor processes?
+    A. The supraorbital nerve
+    B. The infraorbital nerve
+    C. The mental nerve
+    D. None of the above
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;D;D;D;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14069;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    The pleura
+    A. have no sensory innervation.
+    B. are separated by a 2 mm space.
+    C. extend into the neck.
+    D. are composed of respiratory epithelium.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;A;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14070;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    In Angle's Class II Div 2 occlusion there is
+    A. excess overbite of the upper lateral incisors.
+    B. negative overjet of the upper central incisors.
+    C. excess overjet of the upper lateral incisors.
+    D. excess overjet of the upper central incisors.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;D;B;A;0.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14071;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of the following is the body cavity that contains the pituitary gland?
+    A. Abdominal
+    B. Cranial
+    C. Pleural
+    D. Spinal
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;B;B;B;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14072;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.
+    - A. 0
+    - B. 1
+    - C. 2
+    - D. 3
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;B;B;0.0;0.0;1.0;1.0;gpt-4o;gpt-35-turbo;gpt-4o;0.0;0.0;1.0;0.9998770290066081
+14073;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: If aH is an element of a factor group, then |aH| divides |a|.
+    Statement 2: If H and K are subgroups of G, then HK is a subgroup of G.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;C;C;C;1.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;1.0;0.0;0.9999704267136656
+14074;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every element of a group generates a cyclic subgroup of the group.
+    Statement 2: The symmetric group S_10 has 10 elements.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14075;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every function from a finite set onto itself must be one-to-one.
+    Statement 2: Every subgroup of an abelian group is abelian.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;A;C;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14076;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find the characteristic of the ring 2Z.
+    - A. 0
+    - B. 3
+    - C. 12
+    - D. 30
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;A;A;C;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14077;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    What is the embryological origin of the hyoid bone?
+    A. The first pharyngeal arch
+    B. The first and second pharyngeal arches
+    C. The second pharyngeal arch
+    D. The second and third pharyngeal arches
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;C;D;B;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14078;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of these branches of the trigeminal nerve contain somatic motor processes?
+    A. The supraorbital nerve
+    B. The infraorbital nerve
+    C. The mental nerve
+    D. None of the above
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;D;D;D;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14079;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    The pleura
+    A. have no sensory innervation.
+    B. are separated by a 2 mm space.
+    C. extend into the neck.
+    D. are composed of respiratory epithelium.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;A;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14080;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    In Angle's Class II Div 2 occlusion there is
+    A. excess overbite of the upper lateral incisors.
+    B. negative overjet of the upper central incisors.
+    C. excess overjet of the upper lateral incisors.
+    D. excess overjet of the upper central incisors.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;D;B;A;0.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14081;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of the following is the body cavity that contains the pituitary gland?
+    A. Abdominal
+    B. Cranial
+    C. Pleural
+    D. Spinal
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;B;B;B;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14082;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find all c in Z_3 such that Z_3[x]/(x^2 + c) is a field.
+    - A. 0
+    - B. 1
+    - C. 2
+    - D. 3
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;B;B;0.0;0.0;1.0;1.0;gpt-4o;gpt-35-turbo;gpt-4o;0.0;0.0;1.0;0.9998770290066081
+14083;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: If aH is an element of a factor group, then |aH| divides |a|.
+    Statement 2: If H and K are subgroups of G, then HK is a subgroup of G.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;A;C;C;1.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;1.0;0.0;0.9999704267136656
+14084;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every element of a group generates a cyclic subgroup of the group.
+    Statement 2: The symmetric group S_10 has 10 elements.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;C;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14085;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Statement 1: Every function from a finite set onto itself must be one-to-one.
+    Statement 2: Every subgroup of an abelian group is abelian.
+    - A. True, True
+    - B. False, False
+    - C. True, False
+    - D. False, True
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;C;A;C;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14086;"
+    You are a math expert. Answer the following multiple-choice questions about abstract algebra and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Find the characteristic of the ring 2Z.
+    - A. 0
+    - B. 3
+    - C. 12
+    - D. 30
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;A;A;C;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14087;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    What is the embryological origin of the hyoid bone?
+    A. The first pharyngeal arch
+    B. The first and second pharyngeal arches
+    C. The second pharyngeal arch
+    D. The second and third pharyngeal arches
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;C;D;B;1.0;0.0;1.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14088;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of these branches of the trigeminal nerve contain somatic motor processes?
+    A. The supraorbital nerve
+    B. The infraorbital nerve
+    C. The mental nerve
+    D. None of the above
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;D;D;D;D;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14089;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    The pleura
+    A. have no sensory innervation.
+    B. are separated by a 2 mm space.
+    C. extend into the neck.
+    D. are composed of respiratory epithelium.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;C;C;C;A;1.0;1.0;1.0;0.0;claude-35-sonnet;claude-3-haiku;claude-35-sonnet;1.0;0.0;0.0;0.9236967360605597
+14090;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    In Angle's Class II Div 2 occlusion there is
+    A. excess overbite of the upper lateral incisors.
+    B. negative overjet of the upper central incisors.
+    C. excess overjet of the upper lateral incisors.
+    D. excess overjet of the upper central incisors.
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;A;D;B;A;0.0;0.0;0.0;0.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
+14091;"
+    You are a anatomy expert. The following are multiple choice questions (with answers) about anatomy and answer alphabet only, A or B or C or D. Don't give any explanation.
+    Which of the following is the body cavity that contains the pituitary gland?
+    A. Abdominal
+    B. Cranial
+    C. Pleural
+    D. Spinal
+    ";claude-35-sonnet;claude-3-haiku;gpt-4o;gpt-35-turbo;B;B;B;B;1.0;1.0;1.0;1.0;claude-35-sonnet;gpt-35-turbo;claude-35-sonnet;0.0;0.0;1.0;0.9999704267136656
